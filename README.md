@@ -4,7 +4,7 @@ A production-ready static site generator template for business websites with 7 p
 
 [![Eleventy](https://img.shields.io/badge/Eleventy-3.x-blue)](https://11ty.dev/)
 [![Node](https://img.shields.io/badge/Node-18+-green)](https://nodejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](./LICENSE.md)
+[![License](https://img.shields.io/badge/License-CC0%201.0-lightgrey)](./LICENSE.md)
 
 ## Quick Start
 
